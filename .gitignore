@@ -1,0 +1,8 @@
+node_modules/
+out/
+work/
+public/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store

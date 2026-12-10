@@ -1,0 +1,22 @@
+{
+  "name": "unsaid-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free, GitHub-native documentary video engine for the UNSAID channel",
+  "scripts": {
+    "studio": "remotion studio remotion/index.ts",
+    "typecheck": "tsc --noEmit",
+    "bundle": "remotion bundle remotion/index.ts --out-dir=out/bundle"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.546",
+    "@remotion/google-fonts": "4.0.546",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.546"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}
